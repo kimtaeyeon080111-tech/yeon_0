@@ -1,0 +1,1680 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>김태연 (Taeyeon Kim) — TAEYEON.STUDIO | 3D Portfolio & Life Hub</title>
+
+  <!-- Mobile PWA Meta Tags (Single-File Inline Data URI) -->
+  <meta name="theme-color" content="#120e0c" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="TAEYEON.STUDIO" />
+  <meta name="description" content="김태연의 비 오는 밤 3D 작업실 포트폴리오 & 올인원 개인 허브 (대학·장학·취업·증시·뉴스)" />
+
+  <!-- Inline SVG App Icon & Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='40' fill='%23120e0c'/%3E%3Crect x='24' y='52' width='68' height='56' rx='8' fill='%23f59e0b' fill-opacity='0.22' stroke='%23f59e0b' stroke-width='5'/%3E%3Crect x='100' y='52' width='68' height='56' rx='8' fill='%2338bdf8' fill-opacity='0.22' stroke='%2338bdf8' stroke-width='5'/%3E%3Crect x='20' y='124' width='152' height='16' rx='6' fill='%235c3a21'/%3E%3Ctext x='96' y='168' text-anchor='middle' font-family='monospace' font-size='22' font-weight='bold' fill='%23fbbf24'%3ET.STUDIO%3C/text%3E%3C/svg%3E" />
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='40' fill='%23120e0c'/%3E%3Crect x='24' y='52' width='68' height='56' rx='8' fill='%23f59e0b' fill-opacity='0.22' stroke='%23f59e0b' stroke-width='5'/%3E%3Crect x='100' y='52' width='68' height='56' rx='8' fill='%2338bdf8' fill-opacity='0.22' stroke='%2338bdf8' stroke-width='5'/%3E%3Crect x='20' y='124' width='152' height='16' rx='6' fill='%235c3a21'/%3E%3Ctext x='96' y='168' text-anchor='middle' font-family='monospace' font-size='22' font-weight='bold' fill='%23fbbf24'%3ET.STUDIO%3C/text%3E%3C/svg%3E" />
+
+  <!-- Inline Web App Manifest (Data URI) -->
+  <link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%22TAEYEON.STUDIO%20%E2%80%94%203D%20Portfolio%20%26%20Life%20Hub%22%2C%22short_name%22%3A%22TAEYEON%22%2C%22start_url%22%3A%22.%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%230e0b09%22%2C%22theme_color%22%3A%22%23120e0c%22%2C%22lang%22%3A%22ko%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22data%3Aimage%2Fsvg%2Bxml%2C%253Csvg%2520xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%2520viewBox%3D'0%25200%2520192%2520192'%253E%253Crect%2520width%3D'192'%2520height%3D'192'%2520rx%3D'40'%2520fill%3D'%2523120e0c'%2F%253E%253Crect%2520x%3D'24'%2520y%3D'52'%2520width%3D'68'%2520height%3D'56'%2520rx%3D'8'%2520fill%3D'%2523f59e0b'%2520fill-opacity%3D'0.22'%2520stroke%3D'%2523f59e0b'%2520stroke-width%3D'5'%2F%253E%253Crect%2520x%3D'100'%2520y%3D'52'%2520width%3D'68'%2520height%3D'56'%2520rx%3D'8'%2520fill%3D'%252338bdf8'%2520fill-opacity%3D'0.22'%2520stroke%3D'%252338bdf8'%2520stroke-width%3D'5'%2F%253E%253Crect%2520x%3D'20'%2520y%3D'124'%2520width%3D'152'%2520height%3D'16'%2520rx%3D'6'%2520fill%3D'%25235c3a21'%2F%253E%253Ctext%2520x%3D'96'%2520y%3D'168'%2520text-anchor%3D'middle'%2520font-family%3D'monospace'%2520font-size%3D'22'%2520font-weight%3D'bold'%2520fill%3D'%2523fbbf24'%253ET.STUDIO%253C%2Ftext%253E%253C%2Fsvg%253E%22%2C%22sizes%22%3A%22192x192%22%2C%22type%22%3A%22image%2Fsvg%2Bxml%22%7D%5D%7D" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+KR:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Noto Sans KR"', 'Inter', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          colors: {
+            walnut: {
+              950: '#120e0c',
+              900: '#1c1512',
+              800: '#2a201b',
+              700: '#3d2e26',
+              600: '#5c4538',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      background-color: #0e0b09;
+      color: #f4efe6;
+      font-family: 'Noto Sans KR', 'Inter', sans-serif;
+      overflow: hidden;
+      overscroll-behavior: none;
+    }
+    body.text-mode-active {
+      overflow-y: auto;
+      overscroll-behavior: auto;
+    }
+    #webgl-container {
+      position: fixed;
+      inset: 0;
+      z-index: 1;
+      transition: opacity 0.45s ease;
+      touch-action: none;
+    }
+    body.text-mode-active #webgl-container {
+      opacity: 0;
+      pointer-events: none;
+    }
+    /* Safe area spacing for notched phones */
+    #top-control-bar {
+      top: max(0.75rem, env(safe-area-inset-top));
+    }
+    #scrollytelling-hud {
+      bottom: max(0.85rem, env(safe-area-inset-bottom));
+    }
+    .overlay-safe-pad {
+      padding-top: calc(env(safe-area-inset-top) + 7.25rem);
+      padding-bottom: calc(env(safe-area-inset-bottom) + 2.5rem);
+    }
+    @media (min-width: 768px) {
+      .overlay-safe-pad {
+        padding-top: 5.5rem;
+      }
+    }
+
+    /* Subtle Scrollbar */
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: rgba(20, 15, 12, 0.6); }
+    ::-webkit-scrollbar-thumb { background: rgba(217, 119, 6, 0.45); border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: rgba(245, 158, 11, 0.75); }
+
+    .glass-panel {
+      background: rgba(20, 16, 13, 0.86);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(255, 232, 196, 0.13);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.68);
+    }
+    .glass-card {
+      background: rgba(34, 27, 22, 0.76);
+      border: 1px solid rgba(255, 232, 196, 0.11);
+      transition: border-color 0.2s ease, transform 0.2s ease, background 0.2s ease;
+    }
+    .glass-card:hover {
+      border-color: rgba(245, 158, 11, 0.45);
+      background: rgba(42, 33, 27, 0.88);
+    }
+    .wood-accent-line {
+      border-bottom: 2px solid rgba(245, 158, 11, 0.55);
+      padding-bottom: 0.35rem;
+    }
+    @keyframes pulseSoft {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.45; }
+    }
+    .animate-pulse-soft { animation: pulseSoft 2.4s infinite; }
+
+    /* Print optimization for Portfolio Mode */
+    @media print {
+      body, html {
+        overflow: visible !important;
+        background: #ffffff !important;
+        color: #111827 !important;
+        height: auto !important;
+      }
+      #webgl-container, #top-control-bar, #scrollytelling-hud, #hover-tooltip,
+      #hub-overlay, #edit-modal, #case-study-modal, #toast-container, .no-print {
+        display: none !important;
+      }
+      #portfolio-overlay, #text-mode-container {
+        position: static !important;
+        inset: auto !important;
+        background: #ffffff !important;
+        color: #111827 !important;
+        box-shadow: none !important;
+        border: none !important;
+        padding: 0 !important;
+        overflow: visible !important;
+        display: block !important;
+      }
+      .glass-panel, .glass-card {
+        background: #ffffff !important;
+        color: #111827 !important;
+        border: 1px solid #d1d5db !important;
+        box-shadow: none !important;
+      }
+      .text-amber-300, .text-amber-400, .text-amber-200 { color: #92400e !important; }
+      .text-stone-300, .text-stone-400, .text-stone-200 { color: #374151 !important; }
+    }
+  </style>
+</head>
+<body class="selection:bg-amber-500/30 selection:text-amber-200">
+  <!-- 3D WebGL Canvas Container -->
+  <div id="webgl-container" aria-label="3D 비 오는 밤의 작업실"></div>
+
+  <!-- 3D Object Hover Tooltip (Desktop) -->
+  <div id="hover-tooltip" class="fixed z-40 pointer-events-none hidden px-3 py-1.5 rounded-lg bg-walnut-900/95 border border-amber-500/40 text-xs font-medium text-amber-200 shadow-xl backdrop-blur-md"></div>
+
+  <!-- Top Floating Mode Control Bar (Large Touch Targets >= 40px for Mobile) -->
+  <header id="top-control-bar" class="fixed left-1/2 -translate-x-1/2 z-50 w-[96%] max-w-4xl">
+    <div class="glass-panel rounded-2xl p-2 sm:px-3.5 sm:py-2 flex flex-col md:flex-row md:items-center md:justify-between gap-2">
+      <div class="flex items-center justify-between md:justify-start gap-2.5 px-1">
+        <div class="flex items-center gap-2">
+          <span class="w-2.5 h-2.5 rounded-full bg-amber-400 animate-pulse-soft"></span>
+          <span class="text-xs sm:text-sm font-bold tracking-tight text-stone-100">TAEYEON.STUDIO</span>
+        </div>
+        <span class="text-[10px] sm:text-[11px] font-mono text-amber-400/85 px-2 py-0.5 rounded bg-amber-500/10 border border-amber-500/20">DUAL-MODE</span>
+      </div>
+
+      <nav class="grid grid-cols-2 md:flex md:flex-wrap items-center gap-1.5" aria-label="모드 전환">
+        <button data-mode="overview" class="mode-btn min-h-[40px] px-3 py-2 rounded-xl text-xs font-semibold transition-all bg-amber-500 text-walnut-950 shadow-md active:scale-95">
+          3D 데스크 뷰
+        </button>
+        <button data-mode="portfolio" class="mode-btn min-h-[40px] px-3 py-2 rounded-xl text-xs font-semibold transition-all text-stone-200 hover:text-white hover:bg-white/10 active:scale-95">
+          면접 포트폴리오
+        </button>
+        <button data-mode="lifehub" class="mode-btn min-h-[40px] px-3 py-2 rounded-xl text-xs font-semibold transition-all text-stone-200 hover:text-white hover:bg-white/10 active:scale-95">
+          개인 허브 대시보드
+        </button>
+        <button id="toggle-text-mode" class="min-h-[40px] px-3 py-2 rounded-xl text-xs font-mono font-semibold transition-all border border-stone-500/70 text-stone-200 hover:border-amber-400/70 hover:text-amber-300 active:scale-95">
+          HI-FI OFF (텍스트)
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Scrollytelling Keynote HUD (Visible in 3D Overview Mode) -->
+  <aside id="scrollytelling-hud" class="fixed left-1/2 -translate-x-1/2 z-30 w-[95%] max-w-3xl transition-all duration-500">
+    <div class="glass-panel rounded-2xl p-3.5 sm:p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 sm:gap-4">
+      <div class="space-y-1 flex-1">
+        <div class="flex flex-wrap items-center gap-2">
+          <span id="slide-badge" class="text-[11px] font-mono uppercase tracking-wider px-2 py-0.5 rounded bg-amber-500/20 text-amber-300 border border-amber-500/30">SLIDE 01 / 04</span>
+          <span class="text-[11px] text-stone-400">휠/스와이프 또는 모니터 터치로 탐색</span>
+        </div>
+        <h2 id="slide-title" class="text-sm sm:text-lg font-bold text-stone-100 leading-snug">비 오는 밤의 작업실 — 창의적 기술과 일상의 교차점</h2>
+        <p id="slide-desc" class="text-xs sm:text-sm text-stone-300 leading-relaxed">왼쪽 모니터는 면접관용 포트폴리오, 오른쪽 모니터는 대학·장학·취업·증시 올인원 개인 허브입니다.</p>
+      </div>
+      <div class="flex items-center justify-between sm:justify-end w-full sm:w-auto gap-2 shrink-0">
+        <div id="slide-dots" class="flex items-center gap-1.5 mr-1">
+          <button data-slide="0" class="slide-dot w-6 h-2 rounded-full bg-amber-400 transition-all" aria-label="Slide 1"></button>
+          <button data-slide="1" class="slide-dot w-2 h-2 rounded-full bg-stone-600 hover:bg-stone-400 transition-all" aria-label="Slide 2"></button>
+          <button data-slide="2" class="slide-dot w-2 h-2 rounded-full bg-stone-600 hover:bg-stone-400 transition-all" aria-label="Slide 3"></button>
+          <button data-slide="3" class="slide-dot w-2 h-2 rounded-full bg-stone-600 hover:bg-stone-400 transition-all" aria-label="Slide 4"></button>
+        </div>
+        <button id="slide-action-btn" class="min-h-[40px] px-4 py-2 rounded-xl text-xs font-semibold bg-amber-500/20 hover:bg-amber-500 text-amber-300 hover:text-walnut-950 border border-amber-500/40 transition-all active:scale-95">
+          다음 →
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Mode A: Interviewer Portfolio Overlay -->
+  <section id="portfolio-overlay" class="fixed inset-0 z-40 hidden overflow-y-auto overlay-safe-pad px-3 sm:px-8 bg-walnut-950/70 backdrop-blur-md">
+    <div class="max-w-5xl mx-auto glass-panel rounded-3xl p-5 sm:p-10 space-y-9" id="portfolio-content-root"></div>
+  </section>
+
+  <!-- Mode B: Personal Life Hub Overlay -->
+  <section id="hub-overlay" class="fixed inset-0 z-40 hidden overflow-y-auto overlay-safe-pad px-3 sm:px-8 bg-walnut-950/70 backdrop-blur-md">
+    <div class="max-w-6xl mx-auto glass-panel rounded-3xl p-4 sm:p-8 space-y-7" id="hub-content-root"></div>
+  </section>
+
+  <!-- High-Speed Static Text Mode (HI-FI OFF) -->
+  <main id="text-mode-container" class="hidden relative z-30 max-w-5xl mx-auto overlay-safe-pad px-3 sm:px-8 space-y-6">
+    <div class="glass-panel rounded-2xl p-3.5 sm:p-4 flex flex-wrap items-center justify-between gap-3 border-amber-500/30">
+      <div class="flex items-center gap-2 text-xs text-amber-300 font-mono">
+        <span>⚡ HI-FI OFF (고속 텍스트 모드)</span>
+        <span class="text-stone-400 hidden sm:inline">• WebGL GPU 렌더링이 정지되었습니다</span>
+      </div>
+      <div class="flex gap-2 w-full sm:w-auto">
+        <button onclick="switchTextTab('portfolio')" id="text-tab-portfolio" class="flex-1 sm:flex-initial min-h-[40px] px-3 py-2 rounded-xl text-xs font-semibold bg-amber-500 text-walnut-950">면접 포트폴리오</button>
+        <button onclick="switchTextTab('lifehub')" id="text-tab-lifehub" class="flex-1 sm:flex-initial min-h-[40px] px-3 py-2 rounded-xl text-xs font-semibold bg-walnut-800 text-stone-200 hover:text-white">개인 허브 대시보드</button>
+      </div>
+    </div>
+    <div id="text-mode-body" class="glass-panel rounded-3xl p-5 sm:p-10"></div>
+  </main>
+
+  <!-- Keynote Case Study Modal -->
+  <div id="case-study-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-4 bg-black/80 backdrop-blur-md">
+    <div class="glass-panel rounded-3xl w-full max-w-3xl max-h-[90vh] overflow-y-auto p-5 sm:p-8 space-y-5 relative border border-amber-500/30">
+      <button onclick="closeCaseStudy()" aria-label="닫기" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-stone-200">✕</button>
+      <div class="space-y-1 pr-10">
+        <span id="cs-tag" class="text-xs font-mono text-amber-400 uppercase tracking-wider">CASE STUDY</span>
+        <h3 id="cs-title" class="text-lg sm:text-2xl font-bold text-white"></h3>
+        <p id="cs-subtitle" class="text-xs sm:text-sm text-stone-400"></p>
+      </div>
+      <div class="flex flex-wrap items-center gap-1.5 border-b border-white/10 pb-3">
+        <button onclick="setCaseStudySlide(0)" class="cs-step-btn min-h-[38px] px-3 py-1.5 rounded-lg text-xs font-semibold transition-all">01. 문제 정의</button>
+        <button onclick="setCaseStudySlide(1)" class="cs-step-btn min-h-[38px] px-3 py-1.5 rounded-lg text-xs font-semibold transition-all">02. 해결 과정 & 아키텍처</button>
+        <button onclick="setCaseStudySlide(2)" class="cs-step-btn min-h-[38px] px-3 py-1.5 rounded-lg text-xs font-semibold transition-all">03. 핵심 성과 & 배운 점</button>
+      </div>
+      <div id="cs-slide-body" class="min-h-[175px] bg-walnut-900/75 rounded-2xl p-4 sm:p-5 border border-white/10 space-y-3"></div>
+      <div class="flex items-center justify-between pt-1">
+        <button onclick="prevCaseStudySlide()" class="min-h-[40px] px-3.5 py-2 rounded-xl text-xs font-medium bg-white/5 hover:bg-white/15 text-stone-200">← 이전</button>
+        <span id="cs-counter" class="text-xs font-mono text-stone-400">1 / 3</span>
+        <button onclick="nextCaseStudySlide()" class="min-h-[40px] px-4 py-2 rounded-xl text-xs font-bold bg-amber-500 hover:bg-amber-400 text-walnut-950">다음 →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Custom Data Edit Modal -->
+  <div id="edit-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-4 bg-black/80 backdrop-blur-md">
+    <div class="glass-panel rounded-3xl w-full max-w-3xl max-h-[88vh] flex flex-col border border-amber-500/30">
+      <div class="p-4 sm:p-6 border-b border-white/10 flex items-start justify-between gap-2">
+        <div>
+          <h3 class="text-base sm:text-lg font-bold text-white">내 데이터 관리 및 편집 (localStorage 자동 저장)</h3>
+          <p class="text-xs text-stone-400 mt-0.5">프로필·대학 URL 편집 및 JSON 백업/복원으로 PC↔핸드폰 데이터를 동기화하세요.</p>
+        </div>
+        <button onclick="closeEditModal()" aria-label="닫기" class="w-9 h-9 shrink-0 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-stone-200">✕</button>
+      </div>
+      <div id="edit-modal-body" class="p-4 sm:p-6 overflow-y-auto space-y-6 flex-1"></div>
+      <div class="p-4 sm:p-5 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 bg-walnut-950/70 rounded-b-3xl">
+        <div class="flex flex-wrap gap-2">
+          <button onclick="exportDataJSON()" class="min-h-[40px] px-3 py-2 rounded-xl text-xs font-medium bg-white/10 hover:bg-white/20 text-stone-200">JSON 백업 다운로드</button>
+          <label class="min-h-[40px] px-3 py-2 rounded-xl text-xs font-medium bg-white/10 hover:bg-white/20 text-stone-200 cursor-pointer inline-flex items-center">
+            JSON 복원
+            <input type="file" accept=".json,application/json" onchange="importDataJSON(event)" class="hidden" />
+          </label>
+          <button onclick="resetToDefaultData()" class="min-h-[40px] px-3 py-2 rounded-xl text-xs font-medium bg-red-500/20 hover:bg-red-500/30 text-red-300">초기화</button>
+        </div>
+        <button onclick="saveEditModal()" class="min-h-[40px] px-5 py-2 rounded-xl text-xs font-bold bg-amber-500 hover:bg-amber-400 text-walnut-950">저장 후 적용</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toast-container" class="fixed bottom-6 left-1/2 -translate-x-1/2 sm:left-auto sm:translate-x-0 sm:right-6 z-[60] space-y-2 pointer-events-none"></div>
+
+  <script>
+    // =========================================================================
+    // 1. DEFAULT DATA & LOCALSTORAGE STORE (taeyeon_studio_hub_v1)
+    // =========================================================================
+    const STORAGE_KEY = 'taeyeon_studio_hub_v1';
+
+    const DEFAULT_DATA = {
+      profile: {
+        name: '김태연 (Taeyeon Kim)',
+        role: 'Creative Technologist & Full-Stack Frontend Engineer',
+        slogan: '기술의 정밀함에 공간의 온도를 더하는 엔지니어',
+        greeting: '안녕하세요, 면접관님. 사용자 경험을 3D 인터랙션과 견고한 웹 아키텍처로 구현하는 지원자 김태연입니다. 우측 상단에서 [요약 인쇄/PDF]를 누르시면 면접용 요약본을 바로 출력하실 수 있습니다.',
+        showGreeting: true,
+        email: 'taeyeon.kim.dev@gmail.com',
+        github: 'https://github.com/taeyeon-studio',
+        keywords: ['Three.js / WebGL', 'React & Next.js', 'TypeScript', 'Mobile PWA', 'UI/UX Engineering'],
+        strengths: [
+          { title: '몰입형 3D 웹 아키텍처', desc: '외부 무거운 에셋 없이 절차적 지오메트리와 셰이더만으로 60fps 인터랙티브 웹 공간을 구축합니다.' },
+          { title: '이중 모드 & 모바일 접근성', desc: 'WebGL 3D 경험과 고속 텍스트/인쇄 문서를 완벽히 분리하고 PWA로 스마트폰 홈 화면에서도 쾌적하게 동작합니다.' },
+          { title: '문제 해결 중심의 실행력', desc: '학업·장학·취업·증시 데이터를 직접 통합 관리하는 실용 도구를 설계하며 실전 프로덕트 감각을 키웠습니다.' }
+        ]
+      },
+      timeline: [
+        { year: '2026', title: 'TAEYEON.STUDIO 3D 포트폴리오 & 모바일 PWA 허브 런칭', org: '개인 프로젝트', badge: 'Featured' },
+        { year: '2025', title: '교내 SW 중심대학 해커톤 대상 (웹 접근성 실시간 시각화)', org: '한국공학대학교 / 컴퓨터공학부', badge: '수상' },
+        { year: '2025', title: '프론트엔드 엔지니어링 인턴십 수료 (디자인 시스템 구축)', org: '(주)넥스트웨이브랩', badge: '경력' },
+        { year: '2024', title: '정보처리기사 및 SQLD 자격증 취득', org: '한국산업인력공단 / 데이터산업진흥원', badge: '자격' },
+        { year: '2023', title: '컴퓨터공학부 입학 및 웹 그래픽스 연구 소모임 창립', org: '한국공학대학교', badge: '학업' }
+      ],
+      projects: [
+        {
+          id: 'proj-1',
+          title: 'Rainy Desk Dual-Mode Studio',
+          tag: 'Three.js · PWA · Tailwind CSS',
+          summary: '비 오는 밤의 3D 작업실과 고속 문서 모드를 결합한 단일 파일 하이브리드 웹 플랫폼',
+          slides: [
+            {
+              heading: '01. 문제 정의 (Background)',
+              body: '기존 3D 포트폴리오는 초기 로딩이 느리고 모바일/면접관이 핵심 이력을 빠르게 읽기 어렵다는 한계가 있었습니다.',
+              points: ['외부 .glb 모델 의존도 제거 및 GitHub Pages 단일 파일 배포 필요', '시각적 임팩트(3D)와 빠른 문서 열람(HI-FI OFF) 양립 필요']
+            },
+            {
+              heading: '02. 해결 과정 및 아키텍처 (Process)',
+              body: 'Three.js 절차적 지오메트리와 Canvas2D 동적 텍스처로 초경량 3D 씬을 구현하고, 인라인 Data URI PWA 매니페스트를 내장했습니다.',
+              points: ['우드 데스크·듀얼 모니터·빗방울 창문을 코드로 100% 절차 생성', '스크롤/스와이프 키노트(4단계) + 3D 터치/클릭 카메라 보간(Lerp) 통합', 'HI-FI OFF 및 탭 비활성화 시 requestAnimationFrame 완전 정지']
+            },
+            {
+              heading: '03. 핵심 성과 및 배운 점 (Impact)',
+              body: '단일 index.html만으로 PC와 스마트폰 홈 화면 모두에서 60fps 인터랙션과 원클릭 인쇄 레이아웃을 완성했습니다.',
+              points: ['외부 유료 리소스 0원, GitHub Pages 즉시 무료 배포 최적화', 'JSON 백업/복원으로 별도 서버 없이 PC↔핸드폰 데이터 이동 실현']
+            }
+          ]
+        },
+        {
+          id: 'proj-2',
+          title: 'CampusPulse 장학·학사 자동 트래커',
+          tag: 'TypeScript · LocalStorage · Data Viz',
+          summary: '흩어진 대학 공지와 장학금 마감을 D-Day 기준으로 통합 관리하는 학생용 대시보드',
+          slides: [
+            {
+              heading: '01. 문제 정의 (Background)',
+              body: '학교 홈페이지, 학과 공지, 한국장학재단 일정이 분산되어 신청 기간을 놓치는 학생이 많았습니다.',
+              points: ['매 학기 반복되는 장학·등록금 일정의 수동 관리 비효율', '모바일과 데스크톱 모두에서 1초 만에 D-Day 확인 필요']
+            },
+            {
+              heading: '02. 해결 과정 및 아키텍처 (Process)',
+              body: '브라우저 localStorage 영구 저장소와 JSON 백업/복원 엔진을 구축해 서버 비용 없는 개인화 트래커를 개발했습니다.',
+              points: ['마감일 기준 자동 D-Day 연산 및 상태 뱃지(신청가능/마감임박/완료) 분류', '직접 URL과 일정을 편집할 수 있는 노코드 UI 폼 제공']
+            },
+            {
+              heading: '03. 핵심 성과 및 배운 점 (Impact)',
+              body: '교내 학우 테스트 결과 학사 일정 누락률 0%를 기록하며 교내 해커톤 대상을 수상했습니다.',
+              points: ['데이터 무결성을 위한 JSON 스키마 검증 및 원클릭 초기화 지원', '실사용자의 피드백을 반영해 마감임박 하이라이트 UX 고도화']
+            }
+          ]
+        },
+        {
+          id: 'proj-3',
+          title: 'FinSight 실시간 증시·뉴스 브리핑 보드',
+          tag: 'Adapter Pattern · Responsive UI · UX',
+          summary: '글로벌 주요 지수와 관심 기업 목표가를 한 화면에서 추적하는 경량 인텔리전스 위젯',
+          slides: [
+            {
+              heading: '01. 문제 정의 (Background)',
+              body: '금융 앱과 뉴스 포털을 오가며 관심 종목의 목표가 도달 여부를 확인하는 과정이 번거로웠습니다.',
+              points: ['KOSPI/NASDAQ 등 핵심 지수와 개인 관심 종목의 동시 모니터링 부재', 'API 키 노출 없이 확장 가능한 프론트엔드 아키텍처 필요']
+            },
+            {
+              heading: '02. 해결 과정 및 아키텍처 (Process)',
+              body: '실시간 시세 시뮬레이터와 외부 무료 피드 어댑터 패턴을 분리 설계해 즉시 동작하면서도 추후 API 교체가 용이하게 구현했습니다.',
+              points: ['fetchLiveMarketFeed() 확장 포인트로 Finnhub/Yahoo 프록시 연동 대비', '종목별 목표가 대비 현재가 괴리율 자동 계산']
+            },
+            {
+              heading: '03. 핵심 성과 및 배운 점 (Impact)',
+              body: '하루 시작 3분 만에 시장 흐름과 테크 뉴스를 파악할 수 있는 개인 데일리 루틴 허브로 정착했습니다.',
+              points: ['불필요한 차트 노이즈를 제거한 고대비 다크/우드 타이포그래피 적용', '카테고리 필터링과 북마크 메모 기능으로 정보 재활용성 극대화']
+            }
+          ]
+        }
+      ],
+      universityLinks: [
+        { name: '한국공학대 공식 홈', url: 'https://www.tukorea.ac.kr', icon: '🏛️' },
+        { name: '통합 학사 포털', url: 'https://portal.tukorea.ac.kr', icon: '🎓' },
+        { name: 'e-Class (LMS)', url: 'https://eclass.tukorea.ac.kr', icon: '💻' },
+        { name: '중앙도서관 전자자료', url: 'https://library.tukorea.ac.kr', icon: '📚' }
+      ],
+      scholarships: [
+        { id: 'sch-1', title: '2026-2학기 국가장학금 1유형 2차 신청', deadline: '2027-01-08', status: '마감임박', category: '장학' },
+        { id: 'sch-2', title: '교내 성적우수 및 SW인재 장학금 서류 제출', deadline: '2027-01-18', status: '신청가능', category: '장학' },
+        { id: 'sch-3', title: '동계 계절학기 등록금 최종 납부', deadline: '2027-01-05', status: '마감임박', category: '등록' },
+        { id: 'sch-4', title: '2027-1학기 수강신청 장바구니 예비 등록', deadline: '2027-02-04', status: '신청가능', category: '학사' }
+      ],
+      careerLinks: [
+        { name: '원티드 (Wanted)', url: 'https://www.wanted.co.kr' },
+        { name: '점핏 (Jumpit)', url: 'https://www.jumpit.co.kr' },
+        { name: '프로그래머스 채용', url: 'https://career.programmers.co.kr' },
+        { name: '링크드인 (LinkedIn)', url: 'https://www.linkedin.com' }
+      ],
+      jobs: [
+        { id: 'job-1', company: '토스 (Viva Republica)', role: 'Frontend Developer (WebGL/Interactive)', deadline: '2027-01-12', status: '서류준비' },
+        { id: 'job-2', company: '네이버 (NAVER)', role: '웹 플랫폼 프론트엔드 신입', deadline: '2027-01-20', status: '지원완료' },
+        { id: 'job-3', company: '당근 (Karrot)', role: 'Software Engineer, Frontend', deadline: '2027-01-28', status: '관심공고' }
+      ],
+      indices: [
+        { symbol: 'KOSPI', name: '코스피', price: 2548.32, changePct: 0.84 },
+        { symbol: 'KOSDAQ', name: '코스닥', price: 742.15, changePct: -0.31 },
+        { symbol: 'S&P 500', name: '미국 S&P500', price: 6042.80, changePct: 0.62 },
+        { symbol: 'NASDAQ', name: '나스닥 종합', price: 19685.40, changePct: 1.18 },
+        { symbol: 'NIKKEI', name: '니케이 225', price: 39120.50, changePct: 0.25 }
+      ],
+      watchlist: [
+        { id: 'stk-1', ticker: '005930.KS', name: '삼성전자', price: 58400, target: 72000, changePct: 1.21, currency: '₩' },
+        { id: 'stk-2', ticker: '035420.KS', name: 'NAVER', price: 214500, target: 240000, changePct: 2.14, currency: '₩' },
+        { id: 'stk-3', ticker: 'NVDA', name: 'NVIDIA', price: 142.60, target: 165.00, changePct: 1.85, currency: '$' },
+        { id: 'stk-4', ticker: 'AAPL', name: 'Apple', price: 246.30, target: 260.00, changePct: -0.42, currency: '$' }
+      ],
+      news: [
+        { id: 'news-1', category: 'IT/테크', title: 'WebGPU & Three.js 기반 브라우저 3D 렌더링 성능 2배 향상 사례', source: 'TechCrunch KR', time: '2시간 전', bookmarked: true, memo: '차기 버전에서 WebGPU 렌더러 테스트해볼 것' },
+        { id: 'news-2', category: '경제/증시', title: '글로벌 AI 반도체 수요 지속에 나스닥 기술주 강세 마감', source: '한국경제', time: '3시간 전', bookmarked: false, memo: '' },
+        { id: 'news-3', category: '대학/교육', title: '2027학년도 이공계 국가우수장학금 선발 규모 확대 발표', source: '교육부 브리핑', time: '5시간 전', bookmarked: true, memo: '추천서 및 성적표 미리 스캔해두기' },
+        { id: 'news-4', category: 'IT/테크', title: '프론트엔드 채용 시장, "단순 구현 넘어 UX 엔지니어링 역량 중시"', source: '개발자 뉴스레터', time: '어제', bookmarked: false, memo: '' }
+      ]
+    };
+
+    let appData = loadAppData();
+
+    function loadAppData() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return structuredClone(DEFAULT_DATA);
+        const parsed = JSON.parse(raw);
+        return { ...structuredClone(DEFAULT_DATA), ...parsed };
+      } catch {
+        return structuredClone(DEFAULT_DATA);
+      }
+    }
+
+    function saveAppData() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(appData));
+      } catch {
+        // Ignore storage quota errors in restricted private browsing
+      }
+      refreshMonitorTextures();
+    }
+
+    function showToast(msg) {
+      const container = document.getElementById('toast-container');
+      const el = document.createElement('div');
+      el.className = 'px-4 py-2.5 rounded-xl bg-walnut-900/95 border border-amber-500/50 text-amber-200 text-xs font-medium shadow-2xl backdrop-blur-md transition-all duration-300 whitespace-nowrap';
+      el.textContent = msg;
+      container.appendChild(el);
+      setTimeout(() => {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(6px)';
+        setTimeout(() => el.remove(), 300);
+      }, 2600);
+    }
+
+    // =========================================================================
+    // 2. THREE.JS PROCEDURAL 3D STUDIO SCENE (Mobile-Responsive + Touch)
+    // =========================================================================
+    let scene, camera, renderer, raycaster, mouse;
+    let isTextMode = false;
+    let currentMode = 'overview'; // 'overview' | 'portfolio' | 'lifehub'
+    let currentSlide = 0;
+    let animFrameId = null;
+
+    let windowGlassMesh, deskLampLight;
+    let interactiveObjects = [];
+    let rainDrops = [];
+    let rainCanvas, rainCtx, rainTexture;
+    let leftScreenCanvas, leftScreenCtx, leftScreenTexture;
+    let rightScreenCanvas, rightScreenCtx, rightScreenTexture;
+
+    const camTargetPos = new THREE.Vector3(0, 2.35, 5.4);
+    const camTargetLook = new THREE.Vector3(0, 1.35, -0.4);
+    const camCurrentLook = new THREE.Vector3(0, 1.35, -0.4);
+    const pointerParallax = { x: 0, y: 0 };
+
+    const SLIDE_PRESETS = [
+      {
+        badge: 'SLIDE 01 / 04',
+        title: '비 오는 밤의 작업실 — 창의적 기술과 일상의 교차점',
+        desc: '왼쪽 모니터는 면접관용 포트폴리오, 오른쪽 모니터는 대학·장학·취업·증시 올인원 개인 허브입니다.',
+        btnText: '왼쪽 모니터 →',
+        pos: new THREE.Vector3(0, 2.35, 5.4),
+        look: new THREE.Vector3(0, 1.35, -0.4),
+        action: () => goToSlide(1)
+      },
+      {
+        badge: 'SLIDE 02 / 04',
+        title: 'LEFT MONITOR — 면접관용 포트폴리오 & 케이스 스터디',
+        desc: '핵심 프로젝트 3선, 경력·수상 타임라인, 3단계 키노트 케이스 스터디와 원클릭 인쇄를 지원합니다.',
+        btnText: '포트폴리오 열기',
+        pos: new THREE.Vector3(-1.35, 1.65, 2.25),
+        look: new THREE.Vector3(-1.12, 1.48, -0.45),
+        action: () => setAppMode('portfolio')
+      },
+      {
+        badge: 'SLIDE 03 / 04',
+        title: 'RIGHT MONITOR — 대학·취업·증시 실시간 개인 허브',
+        desc: '장학금 D-Day, 채용 트래커, 글로벌 증시, IT/경제 뉴스를 브라우저에서 즉시 편집·저장합니다.',
+        btnText: '개인 허브 열기',
+        pos: new THREE.Vector3(1.35, 1.65, 2.25),
+        look: new THREE.Vector3(1.12, 1.48, -0.45),
+        action: () => setAppMode('lifehub')
+      },
+      {
+        badge: 'SLIDE 04 / 04',
+        title: '마무리 — 고속 텍스트 모드 & 원클릭 이력서 출력',
+        desc: 'HI-FI OFF 전환으로 배터리를 아끼거나, 포트폴리오 인쇄/PDF 저장을 바로 실행해보세요.',
+        btnText: '포트폴리오 보기',
+        pos: new THREE.Vector3(-2.3, 2.6, 4.4),
+        look: new THREE.Vector3(0, 1.25, -0.3),
+        action: () => setAppMode('portfolio')
+      }
+    ];
+
+    function getResponsiveCameraPos(basePos) {
+      const aspect = window.innerWidth / Math.max(window.innerHeight, 1);
+      // Pull camera back gracefully on portrait smartphones so both monitors fit cleanly
+      const mobileScale = aspect < 0.7 ? 1.55 : aspect < 1.0 ? 1.28 : 1.0;
+      const yLift = aspect < 0.7 ? 0.35 : 0;
+      return new THREE.Vector3(basePos.x, basePos.y + yLift, basePos.z * mobileScale);
+    }
+
+    function createWoodTexture() {
+      const c = document.createElement('canvas');
+      c.width = 512; c.height = 512;
+      const ctx = c.getContext('2d');
+      ctx.fillStyle = '#3b2618';
+      ctx.fillRect(0, 0, 512, 512);
+      for (let i = 0; i < 160; i++) {
+        const y = Math.random() * 512;
+        const h = 1 + Math.random() * 4;
+        ctx.fillStyle = i % 2 === 0 ? 'rgba(28, 15, 8, 0.25)' : 'rgba(92, 60, 36, 0.22)';
+        ctx.fillRect(0, y, 512, h);
+      }
+      const tex = new THREE.CanvasTexture(c);
+      tex.wrapS = THREE.RepeatWrapping;
+      tex.wrapT = THREE.RepeatWrapping;
+      tex.repeat.set(2, 1);
+      return tex;
+    }
+
+    function createRainWindowTexture() {
+      rainCanvas = document.createElement('canvas');
+      rainCanvas.width = 512; rainCanvas.height = 384;
+      rainCtx = rainCanvas.getContext('2d');
+      for (let i = 0; i < 95; i++) {
+        rainDrops.push({
+          x: Math.random() * 512,
+          y: Math.random() * 384,
+          len: 10 + Math.random() * 24,
+          speed: 3.5 + Math.random() * 5.5,
+          alpha: 0.25 + Math.random() * 0.5
+        });
+      }
+      rainTexture = new THREE.CanvasTexture(rainCanvas);
+      return rainTexture;
+    }
+
+    function updateRainWindowTexture() {
+      if (!rainCtx) return;
+      const grad = rainCtx.createLinearGradient(0, 0, 0, 384);
+      grad.addColorStop(0, '#070b14');
+      grad.addColorStop(0.65, '#101828');
+      grad.addColorStop(1, '#1a1412');
+      rainCtx.fillStyle = grad;
+      rainCtx.fillRect(0, 0, 512, 384);
+
+      const bokehs = [
+        [90, 270, 26, 'rgba(245, 158, 11, 0.16)'],
+        [150, 295, 18, 'rgba(56, 189, 248, 0.14)'],
+        [280, 260, 30, 'rgba(251, 191, 36, 0.15)'],
+        [360, 285, 22, 'rgba(244, 63, 94, 0.12)'],
+        [430, 250, 28, 'rgba(245, 158, 11, 0.14)']
+      ];
+      for (const [bx, by, br, bc] of bokehs) {
+        rainCtx.beginPath();
+        rainCtx.arc(bx, by, br, 0, Math.PI * 2);
+        rainCtx.fillStyle = bc;
+        rainCtx.fill();
+      }
+
+      rainCtx.lineWidth = 1.4;
+      for (const d of rainDrops) {
+        d.y += d.speed;
+        d.x -= d.speed * 0.12;
+        if (d.y > 384) { d.y = -20; d.x = Math.random() * 540; }
+        rainCtx.strokeStyle = `rgba(195, 220, 255, ${d.alpha})`;
+        rainCtx.beginPath();
+        rainCtx.moveTo(d.x, d.y);
+        rainCtx.lineTo(d.x - d.len * 0.12, d.y + d.len);
+        rainCtx.stroke();
+      }
+      rainTexture.needsUpdate = true;
+    }
+
+    function createMonitorTextures() {
+      leftScreenCanvas = document.createElement('canvas');
+      leftScreenCanvas.width = 512; leftScreenCanvas.height = 320;
+      leftScreenCtx = leftScreenCanvas.getContext('2d');
+      leftScreenTexture = new THREE.CanvasTexture(leftScreenCanvas);
+
+      rightScreenCanvas = document.createElement('canvas');
+      rightScreenCanvas.width = 512; rightScreenCanvas.height = 320;
+      rightScreenCtx = rightScreenCanvas.getContext('2d');
+      rightScreenTexture = new THREE.CanvasTexture(rightScreenCanvas);
+
+      refreshMonitorTextures();
+    }
+
+    function refreshMonitorTextures() {
+      if (!leftScreenCtx || !rightScreenCtx) return;
+
+      // Left Monitor: [INTERVIEW PORTFOLIO MODE]
+      leftScreenCtx.fillStyle = '#14110f';
+      leftScreenCtx.fillRect(0, 0, 512, 320);
+      leftScreenCtx.fillStyle = '#f59e0b';
+      leftScreenCtx.fillRect(24, 24, 235, 24);
+      leftScreenCtx.fillStyle = '#14110f';
+      leftScreenCtx.font = 'bold 12px monospace';
+      leftScreenCtx.fillText('INTERVIEW PORTFOLIO MODE', 34, 40);
+
+      leftScreenCtx.fillStyle = '#f5efe6';
+      leftScreenCtx.font = 'bold 22px sans-serif';
+      leftScreenCtx.fillText(appData.profile.name, 24, 82);
+      leftScreenCtx.fillStyle = '#d6cfc7';
+      leftScreenCtx.font = '13px sans-serif';
+      leftScreenCtx.fillText(appData.profile.role, 24, 106);
+
+      appData.projects.slice(0, 3).forEach((p, idx) => {
+        const y = 132 + idx * 54;
+        leftScreenCtx.fillStyle = 'rgba(255, 255, 255, 0.06)';
+        leftScreenCtx.fillRect(24, y, 464, 44);
+        leftScreenCtx.fillStyle = '#fbbf24';
+        leftScreenCtx.font = 'bold 13px sans-serif';
+        leftScreenCtx.fillText(`0${idx + 1}. ${p.title}`, 36, y + 20);
+        leftScreenCtx.fillStyle = '#a8a29e';
+        leftScreenCtx.font = '11px monospace';
+        leftScreenCtx.fillText(p.tag, 36, y + 36);
+      });
+      leftScreenTexture.needsUpdate = true;
+
+      // Right Monitor: [PERSONAL LIFE HUB MODE]
+      rightScreenCtx.fillStyle = '#101418';
+      rightScreenCtx.fillRect(0, 0, 512, 320);
+      rightScreenCtx.fillStyle = '#38bdf8';
+      rightScreenCtx.fillRect(24, 24, 225, 24);
+      rightScreenCtx.fillStyle = '#0f172a';
+      rightScreenCtx.font = 'bold 12px monospace';
+      rightScreenCtx.fillText('PERSONAL LIFE HUB MODE', 34, 40);
+
+      appData.indices.slice(0, 3).forEach((idxItem, i) => {
+        const x = 24 + i * 158;
+        rightScreenCtx.fillStyle = 'rgba(255,255,255,0.06)';
+        rightScreenCtx.fillRect(x, 64, 148, 56);
+        rightScreenCtx.fillStyle = '#cbd5e1';
+        rightScreenCtx.font = 'bold 12px monospace';
+        rightScreenCtx.fillText(idxItem.symbol, x + 10, 84);
+        rightScreenCtx.fillStyle = idxItem.changePct >= 0 ? '#34d399' : '#f87171';
+        rightScreenCtx.font = 'bold 14px monospace';
+        rightScreenCtx.fillText(`${idxItem.price.toLocaleString()} (${idxItem.changePct >= 0 ? '+' : ''}${idxItem.changePct}%)`, x + 10, 106);
+      });
+
+      rightScreenCtx.fillStyle = '#f8fafc';
+      rightScreenCtx.font = 'bold 13px sans-serif';
+      rightScreenCtx.fillText('학사 · 장학 D-Day & 주요 일정', 24, 148);
+      appData.scholarships.slice(0, 3).forEach((s, i) => {
+        const y = 162 + i * 44;
+        rightScreenCtx.fillStyle = 'rgba(255,255,255,0.05)';
+        rightScreenCtx.fillRect(24, y, 464, 36);
+        rightScreenCtx.fillStyle = '#fbbf24';
+        rightScreenCtx.font = 'bold 12px monospace';
+        rightScreenCtx.fillText(calcDDay(s.deadline), 34, y + 22);
+        rightScreenCtx.fillStyle = '#e2e8f0';
+        rightScreenCtx.font = '12px sans-serif';
+        rightScreenCtx.fillText(s.title.slice(0, 34), 100, y + 22);
+      });
+      rightScreenTexture.needsUpdate = true;
+    }
+
+    function initThreeScene() {
+      const container = document.getElementById('webgl-container');
+      scene = new THREE.Scene();
+      scene.background = new THREE.Color('#0c0908');
+      scene.fog = new THREE.FogExp2('#0c0908', 0.055);
+
+      const aspect = window.innerWidth / Math.max(window.innerHeight, 1);
+      camera = new THREE.PerspectiveCamera(aspect < 0.75 ? 52 : 45, aspect, 0.1, 60);
+      camTargetPos.copy(getResponsiveCameraPos(SLIDE_PRESETS[0].pos));
+      camera.position.copy(camTargetPos);
+
+      renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' });
+      renderer.setSize(window.innerWidth, window.innerHeight);
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+      renderer.shadowMap.enabled = true;
+      renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+      renderer.toneMapping = THREE.ACESFilmicToneMapping;
+      renderer.toneMappingExposure = 1.05;
+      container.appendChild(renderer.domElement);
+
+      raycaster = new THREE.Raycaster();
+      mouse = new THREE.Vector2();
+
+      // Lighting
+      scene.add(new THREE.AmbientLight('#2b211a', 0.85));
+
+      const windowLight = new THREE.DirectionalLight('#6488b8', 0.85);
+      windowLight.position.set(0, 3.5, -4);
+      scene.add(windowLight);
+
+      deskLampLight = new THREE.PointLight('#ffaa4c', 2.8, 8.5, 1.5);
+      deskLampLight.position.set(-2.1, 2.15, 0.25);
+      deskLampLight.castShadow = true;
+      deskLampLight.shadow.mapSize.width = 1024;
+      deskLampLight.shadow.mapSize.height = 1024;
+      deskLampLight.shadow.bias = -0.001;
+      scene.add(deskLampLight);
+
+      const leftGlow = new THREE.PointLight('#f59e0b', 0.65, 3.2);
+      leftGlow.position.set(-1.15, 1.45, 0.15);
+      scene.add(leftGlow);
+
+      const rightGlow = new THREE.PointLight('#38bdf8', 0.65, 3.2);
+      rightGlow.position.set(1.15, 1.45, 0.15);
+      scene.add(rightGlow);
+
+      // Back Wall & Rainy Window
+      const backWall = new THREE.Mesh(
+        new THREE.PlaneGeometry(18, 9),
+        new THREE.MeshStandardMaterial({ color: '#181310', roughness: 0.9 })
+      );
+      backWall.position.set(0, 2.5, -1.6);
+      backWall.receiveShadow = true;
+      scene.add(backWall);
+
+      const windowFrame = new THREE.Mesh(
+        new THREE.BoxGeometry(5.6, 3.4, 0.12),
+        new THREE.MeshStandardMaterial({ color: '#241a14', roughness: 0.7 })
+      );
+      windowFrame.position.set(0, 2.45, -1.56);
+      scene.add(windowFrame);
+
+      windowGlassMesh = new THREE.Mesh(
+        new THREE.PlaneGeometry(5.2, 3.0),
+        new THREE.MeshBasicMaterial({ map: createRainWindowTexture() })
+      );
+      windowGlassMesh.position.set(0, 2.45, -1.49);
+      windowGlassMesh.userData = { target: 'overview', label: '비 오는 창가 (3D 전체 뷰로 리셋)' };
+      scene.add(windowGlassMesh);
+      interactiveObjects.push(windowGlassMesh);
+
+      const mullionMat = new THREE.MeshStandardMaterial({ color: '#1e1510', roughness: 0.8 });
+      const vMullion = new THREE.Mesh(new THREE.BoxGeometry(0.08, 3.0, 0.06), mullionMat);
+      vMullion.position.set(0, 2.45, -1.46);
+      scene.add(vMullion);
+      const hMullion = new THREE.Mesh(new THREE.BoxGeometry(5.2, 0.08, 0.06), mullionMat);
+      hMullion.position.set(0, 2.45, -1.46);
+      scene.add(hMullion);
+
+      // Walnut Wood Desk
+      const deskTop = new THREE.Mesh(
+        new THREE.BoxGeometry(6.2, 0.14, 2.5),
+        new THREE.MeshStandardMaterial({ map: createWoodTexture(), roughness: 0.58, metalness: 0.05 })
+      );
+      deskTop.position.set(0, 0.65, 0);
+      deskTop.receiveShadow = true;
+      deskTop.castShadow = true;
+      scene.add(deskTop);
+
+      const deskMatPad = new THREE.Mesh(
+        new THREE.BoxGeometry(2.7, 0.015, 1.05),
+        new THREE.MeshStandardMaterial({ color: '#1c1b1a', roughness: 0.95 })
+      );
+      deskMatPad.position.set(0, 0.728, 0.25);
+      deskMatPad.receiveShadow = true;
+      scene.add(deskMatPad);
+
+      createMonitorTextures();
+
+      function buildMonitor(x, z, rotY, screenTex, targetMode, label) {
+        const group = new THREE.Group();
+        group.position.set(x, 0.72, z);
+        group.rotation.y = rotY;
+
+        const standBase = new THREE.Mesh(
+          new THREE.BoxGeometry(0.55, 0.03, 0.32),
+          new THREE.MeshStandardMaterial({ color: '#2b2b2e', metalness: 0.6, roughness: 0.4 })
+        );
+        standBase.position.y = 0.015;
+        standBase.castShadow = true;
+        group.add(standBase);
+
+        const standNeck = new THREE.Mesh(
+          new THREE.BoxGeometry(0.09, 0.45, 0.07),
+          new THREE.MeshStandardMaterial({ color: '#2b2b2e', metalness: 0.6, roughness: 0.4 })
+        );
+        standNeck.position.set(0, 0.24, -0.06);
+        standNeck.castShadow = true;
+        group.add(standNeck);
+
+        const bezel = new THREE.Mesh(
+          new THREE.BoxGeometry(2.05, 1.25, 0.06),
+          new THREE.MeshStandardMaterial({ color: '#141416', roughness: 0.45, metalness: 0.3 })
+        );
+        bezel.position.set(0, 0.76, 0);
+        bezel.castShadow = true;
+        group.add(bezel);
+
+        const screen = new THREE.Mesh(
+          new THREE.PlaneGeometry(1.94, 1.14),
+          new THREE.MeshBasicMaterial({ map: screenTex })
+        );
+        screen.position.set(0, 0.76, 0.033);
+        screen.userData = { target: targetMode, label };
+        group.add(screen);
+        interactiveObjects.push(screen);
+
+        scene.add(group);
+      }
+
+      buildMonitor(-1.12, -0.45, 0.18, leftScreenTexture, 'portfolio', '왼쪽 모니터 클릭: 면접 포트폴리오 모드');
+      buildMonitor(1.12, -0.45, -0.18, rightScreenTexture, 'lifehub', '오른쪽 모니터 클릭: 개인 허브 대시보드');
+
+      // Keyboard & Mouse
+      const keyboard = new THREE.Mesh(
+        new THREE.BoxGeometry(0.95, 0.035, 0.32),
+        new THREE.MeshStandardMaterial({ color: '#272422', roughness: 0.6 })
+      );
+      keyboard.position.set(-0.15, 0.75, 0.32);
+      keyboard.castShadow = true;
+      scene.add(keyboard);
+
+      const mouseObj = new THREE.Mesh(
+        new THREE.BoxGeometry(0.14, 0.04, 0.22),
+        new THREE.MeshStandardMaterial({ color: '#272422', roughness: 0.5 })
+      );
+      mouseObj.position.set(0.58, 0.75, 0.32);
+      mouseObj.castShadow = true;
+      scene.add(mouseObj);
+
+      // Warm Desk Lamp
+      const lampGroup = new THREE.Group();
+      lampGroup.position.set(-2.25, 0.72, -0.15);
+      lampGroup.add(new THREE.Mesh(
+        new THREE.CylinderGeometry(0.22, 0.24, 0.04, 24),
+        new THREE.MeshStandardMaterial({ color: '#2c221c', metalness: 0.5, roughness: 0.5 })
+      ));
+      const lampPole = new THREE.Mesh(
+        new THREE.CylinderGeometry(0.025, 0.025, 1.35, 12),
+        new THREE.MeshStandardMaterial({ color: '#b47b44', metalness: 0.7, roughness: 0.35 })
+      );
+      lampPole.position.y = 0.67;
+      lampGroup.add(lampPole);
+      const lampShade = new THREE.Mesh(
+        new THREE.ConeGeometry(0.28, 0.32, 24, 1, true),
+        new THREE.MeshStandardMaterial({ color: '#3b2b20', roughness: 0.5, side: THREE.DoubleSide })
+      );
+      lampShade.position.set(0.16, 1.32, 0.16);
+      lampShade.rotation.z = -0.35;
+      lampGroup.add(lampShade);
+      scene.add(lampGroup);
+
+      // Coffee Mug
+      const mug = new THREE.Mesh(
+        new THREE.CylinderGeometry(0.11, 0.095, 0.24, 20),
+        new THREE.MeshStandardMaterial({ color: '#d6c7b2', roughness: 0.35 })
+      );
+      mug.position.set(1.58, 0.84, 0.45);
+      mug.castShadow = true;
+      mug.userData = { target: 'overview', label: '머그컵 (3D 데스크 전체 뷰)' };
+      scene.add(mug);
+      interactiveObjects.push(mug);
+
+      // Retro LED Clock
+      const retroClock = new THREE.Mesh(
+        new THREE.BoxGeometry(0.45, 0.18, 0.22),
+        new THREE.MeshStandardMaterial({ color: '#231f1d', roughness: 0.5, metalness: 0.2 })
+      );
+      retroClock.position.set(2.25, 0.81, -0.15);
+      retroClock.rotation.y = -0.25;
+      retroClock.castShadow = true;
+      scene.add(retroClock);
+
+      const clockLed = new THREE.Mesh(
+        new THREE.PlaneGeometry(0.32, 0.09),
+        new THREE.MeshBasicMaterial({ color: '#f59e0b' })
+      );
+      clockLed.position.set(2.22, 0.81, -0.036);
+      clockLed.rotation.y = -0.25;
+      scene.add(clockLed);
+
+      // Leather Notebook
+      const notebook = new THREE.Mesh(
+        new THREE.BoxGeometry(0.42, 0.025, 0.56),
+        new THREE.MeshStandardMaterial({ color: '#5c3a21', roughness: 0.75 })
+      );
+      notebook.position.set(-1.55, 0.735, 0.38);
+      notebook.rotation.y = 0.2;
+      notebook.castShadow = true;
+      scene.add(notebook);
+
+      // Event Listeners (Desktop + Mobile Touch Swipe)
+      window.addEventListener('resize', onWindowResize);
+      window.addEventListener('mousemove', onPointerMove);
+      renderer.domElement.addEventListener('click', onCanvasClick);
+      window.addEventListener('wheel', onWheelScroll, { passive: true });
+      setupTouchSwipe(renderer.domElement);
+
+      document.addEventListener('visibilitychange', () => {
+        if (document.hidden) stopRenderLoop();
+        else if (!isTextMode) startRenderLoop();
+      });
+
+      startRenderLoop();
+    }
+
+    function setupTouchSwipe(el) {
+      let startX = 0, startY = 0;
+      el.addEventListener('touchstart', (e) => {
+        if (currentMode !== 'overview' || isTextMode || e.touches.length !== 1) return;
+        startX = e.touches[0].clientX;
+        startY = e.touches[0].clientY;
+      }, { passive: true });
+
+      el.addEventListener('touchend', (e) => {
+        if (currentMode !== 'overview' || isTextMode || e.changedTouches.length !== 1) return;
+        const dx = e.changedTouches[0].clientX - startX;
+        const dy = e.changedTouches[0].clientY - startY;
+        const threshold = 42;
+        if (Math.abs(dy) > threshold && Math.abs(dy) > Math.abs(dx)) {
+          if (dy < 0) goToSlide((currentSlide + 1) % SLIDE_PRESETS.length);
+          else goToSlide((currentSlide - 1 + SLIDE_PRESETS.length) % SLIDE_PRESETS.length);
+        } else if (Math.abs(dx) > threshold && Math.abs(dx) > Math.abs(dy)) {
+          if (dx < 0) goToSlide((currentSlide + 1) % SLIDE_PRESETS.length);
+          else goToSlide((currentSlide - 1 + SLIDE_PRESETS.length) % SLIDE_PRESETS.length);
+        }
+      }, { passive: true });
+    }
+
+    function onWindowResize() {
+      if (!camera || !renderer) return;
+      const aspect = window.innerWidth / Math.max(window.innerHeight, 1);
+      camera.aspect = aspect;
+      camera.fov = aspect < 0.75 ? 52 : 45;
+      camera.updateProjectionMatrix();
+      renderer.setSize(window.innerWidth, window.innerHeight);
+      if (currentMode === 'overview') {
+        camTargetPos.copy(getResponsiveCameraPos(SLIDE_PRESETS[currentSlide].pos));
+      }
+    }
+
+    function onPointerMove(e) {
+      pointerParallax.x = (e.clientX / window.innerWidth) * 2 - 1;
+      pointerParallax.y = -(e.clientY / window.innerHeight) * 2 + 1;
+
+      if (currentMode !== 'overview' || isTextMode) {
+        document.getElementById('hover-tooltip').classList.add('hidden');
+        return;
+      }
+
+      mouse.x = pointerParallax.x;
+      mouse.y = pointerParallax.y;
+      raycaster.setFromCamera(mouse, camera);
+      const hits = raycaster.intersectObjects(interactiveObjects, false);
+      const tooltip = document.getElementById('hover-tooltip');
+      if (hits.length > 0 && hits[0].object.userData.label) {
+        document.body.style.cursor = 'pointer';
+        tooltip.textContent = hits[0].object.userData.label;
+        tooltip.style.left = `${e.clientX + 14}px`;
+        tooltip.style.top = `${e.clientY + 14}px`;
+        tooltip.classList.remove('hidden');
+      } else {
+        document.body.style.cursor = 'default';
+        tooltip.classList.add('hidden');
+      }
+    }
+
+    function onCanvasClick(e) {
+      if (currentMode !== 'overview' || isTextMode) return;
+      mouse.x = (e.clientX / window.innerWidth) * 2 - 1;
+      mouse.y = -(e.clientY / window.innerHeight) * 2 + 1;
+      raycaster.setFromCamera(mouse, camera);
+      const hits = raycaster.intersectObjects(interactiveObjects, false);
+      if (hits.length > 0) {
+        const target = hits[0].object.userData.target;
+        if (target === 'portfolio') setAppMode('portfolio');
+        else if (target === 'lifehub') setAppMode('lifehub');
+        else goToSlide(0);
+      }
+    }
+
+    let lastWheelTime = 0;
+    function onWheelScroll(e) {
+      if (currentMode !== 'overview' || isTextMode) return;
+      const now = Date.now();
+      if (now - lastWheelTime < 450) return;
+      lastWheelTime = now;
+      if (e.deltaY > 15) goToSlide((currentSlide + 1) % SLIDE_PRESETS.length);
+      else if (e.deltaY < -15) goToSlide((currentSlide - 1 + SLIDE_PRESETS.length) % SLIDE_PRESETS.length);
+    }
+
+    function goToSlide(idx) {
+      currentSlide = idx;
+      const preset = SLIDE_PRESETS[idx];
+      camTargetPos.copy(getResponsiveCameraPos(preset.pos));
+      camTargetLook.copy(preset.look);
+
+      document.getElementById('slide-badge').textContent = preset.badge;
+      document.getElementById('slide-title').textContent = preset.title;
+      document.getElementById('slide-desc').textContent = preset.desc;
+      const actionBtn = document.getElementById('slide-action-btn');
+      actionBtn.textContent = preset.btnText;
+      actionBtn.onclick = preset.action;
+
+      document.querySelectorAll('.slide-dot').forEach((dot, i) => {
+        dot.className = i === idx
+          ? 'slide-dot w-6 h-2 rounded-full bg-amber-400 transition-all'
+          : 'slide-dot w-2 h-2 rounded-full bg-stone-600 hover:bg-stone-400 transition-all';
+      });
+    }
+
+    function animateScene() {
+      animFrameId = requestAnimationFrame(animateScene);
+      if (document.hidden || isTextMode) return;
+
+      updateRainWindowTexture();
+
+      const px = currentMode === 'overview' ? pointerParallax.x * 0.16 : 0;
+      const py = currentMode === 'overview' ? pointerParallax.y * 0.08 : 0;
+      const desiredPos = new THREE.Vector3(camTargetPos.x + px, camTargetPos.y + py, camTargetPos.z);
+
+      camera.position.lerp(desiredPos, 0.06);
+      camCurrentLook.lerp(camTargetLook, 0.07);
+      camera.lookAt(camCurrentLook);
+      renderer.render(scene, camera);
+    }
+
+    function startRenderLoop() { if (!animFrameId) animateScene(); }
+    function stopRenderLoop() {
+      if (animFrameId) { cancelAnimationFrame(animFrameId); animFrameId = null; }
+    }
+
+    // =========================================================================
+    // 3. MODE SWITCHING & HI-FI OFF (TEXT MODE)
+    // =========================================================================
+    function setAppMode(mode) {
+      currentMode = mode;
+      if (isTextMode) {
+        if (mode === 'portfolio' || mode === 'lifehub') switchTextTab(mode);
+        return;
+      }
+
+      const pOverlay = document.getElementById('portfolio-overlay');
+      const hOverlay = document.getElementById('hub-overlay');
+      const hud = document.getElementById('scrollytelling-hud');
+
+      pOverlay.classList.add('hidden');
+      hOverlay.classList.add('hidden');
+      hud.classList.add('hidden');
+
+      if (mode === 'overview') {
+        hud.classList.remove('hidden');
+        goToSlide(currentSlide);
+      } else if (mode === 'portfolio') {
+        camTargetPos.copy(getResponsiveCameraPos(SLIDE_PRESETS[1].pos));
+        camTargetLook.copy(SLIDE_PRESETS[1].look);
+        renderPortfolioInto('portfolio-content-root');
+        pOverlay.classList.remove('hidden');
+        pOverlay.scrollTop = 0;
+      } else if (mode === 'lifehub') {
+        camTargetPos.copy(getResponsiveCameraPos(SLIDE_PRESETS[2].pos));
+        camTargetLook.copy(SLIDE_PRESETS[2].look);
+        renderLifeHubInto('hub-content-root');
+        hOverlay.classList.remove('hidden');
+        hOverlay.scrollTop = 0;
+      }
+
+      document.querySelectorAll('.mode-btn').forEach(btn => {
+        const active = btn.dataset.mode === mode;
+        btn.className = active
+          ? 'mode-btn min-h-[40px] px-3 py-2 rounded-xl text-xs font-semibold transition-all bg-amber-500 text-walnut-950 shadow-md active:scale-95'
+          : 'mode-btn min-h-[40px] px-3 py-2 rounded-xl text-xs font-semibold transition-all text-stone-200 hover:text-white hover:bg-white/10 active:scale-95';
+      });
+    }
+
+    function toggleTextMode() {
+      isTextMode = !isTextMode;
+      const btn = document.getElementById('toggle-text-mode');
+      const textContainer = document.getElementById('text-mode-container');
+      const pOverlay = document.getElementById('portfolio-overlay');
+      const hOverlay = document.getElementById('hub-overlay');
+      const hud = document.getElementById('scrollytelling-hud');
+
+      if (isTextMode) {
+        document.body.classList.add('text-mode-active');
+        stopRenderLoop();
+        pOverlay.classList.add('hidden');
+        hOverlay.classList.add('hidden');
+        hud.classList.add('hidden');
+        textContainer.classList.remove('hidden');
+        btn.textContent = 'HI-FI ON (3D 복귀)';
+        btn.classList.add('bg-amber-500/20', 'text-amber-300', 'border-amber-400');
+        switchTextTab(currentMode === 'lifehub' ? 'lifehub' : 'portfolio');
+      } else {
+        document.body.classList.remove('text-mode-active');
+        textContainer.classList.add('hidden');
+        btn.textContent = 'HI-FI OFF (텍스트)';
+        btn.classList.remove('bg-amber-500/20', 'text-amber-300', 'border-amber-400');
+        startRenderLoop();
+        setAppMode(currentMode);
+      }
+    }
+
+    function switchTextTab(tab) {
+      const pBtn = document.getElementById('text-tab-portfolio');
+      const lBtn = document.getElementById('text-tab-lifehub');
+      if (tab === 'portfolio') {
+        pBtn.className = 'flex-1 sm:flex-initial min-h-[40px] px-3 py-2 rounded-xl text-xs font-semibold bg-amber-500 text-walnut-950';
+        lBtn.className = 'flex-1 sm:flex-initial min-h-[40px] px-3 py-2 rounded-xl text-xs font-semibold bg-walnut-800 text-stone-200 hover:text-white';
+        renderPortfolioInto('text-mode-body');
+      } else {
+        lBtn.className = 'flex-1 sm:flex-initial min-h-[40px] px-3 py-2 rounded-xl text-xs font-semibold bg-amber-500 text-walnut-950';
+        pBtn.className = 'flex-1 sm:flex-initial min-h-[40px] px-3 py-2 rounded-xl text-xs font-semibold bg-walnut-800 text-stone-200 hover:text-white';
+        renderLifeHubInto('text-mode-body');
+      }
+    }
+
+    // =========================================================================
+    // 4. MODE A: INTERVIEWER PORTFOLIO RENDERER & CASE STUDY MODAL
+    // =========================================================================
+    function renderPortfolioInto(containerId) {
+      const root = document.getElementById(containerId);
+      const { profile, timeline, projects } = appData;
+
+      root.innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-2.5 border-b border-white/10 pb-4 no-print">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="px-2.5 py-1 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-300 text-xs font-mono">INTERVIEW PORTFOLIO MODE</span>
+            <button onclick="toggleGreeting()" class="min-h-[38px] px-3 py-1.5 rounded-xl bg-white/5 hover:bg-white/10 text-stone-200 text-xs">
+              ${profile.showGreeting ? '인사말 숨기기' : '인사말 보기'}
+            </button>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <button onclick="copyText('${profile.email}', '이메일이 복사되었습니다')" class="min-h-[38px] px-3 py-1.5 rounded-xl bg-white/5 hover:bg-white/15 text-xs text-stone-200 border border-white/10">📧 이메일 복사</button>
+            <button onclick="copyText('${profile.github}', 'GitHub 주소가 복사되었습니다')" class="min-h-[38px] px-3 py-1.5 rounded-xl bg-white/5 hover:bg-white/15 text-xs text-stone-200 border border-white/10">🔗 GitHub 복사</button>
+            <button onclick="window.print()" class="min-h-[38px] px-3.5 py-1.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-walnut-950 text-xs font-bold shadow">🖨️ 요약 인쇄 / PDF</button>
+          </div>
+        </div>
+
+        ${profile.showGreeting ? `
+          <div class="rounded-2xl p-4 bg-amber-500/10 border border-amber-500/25 text-xs sm:text-sm text-amber-100 leading-relaxed">
+            <strong class="text-amber-300">💬 지원자 한마디:</strong> ${profile.greeting}
+          </div>
+        ` : ''}
+
+        <div class="space-y-5">
+          <div class="space-y-2">
+            <p class="text-xs font-mono text-amber-400 uppercase tracking-widest">${profile.role}</p>
+            <h1 class="text-2xl sm:text-4xl font-bold text-white tracking-tight">${profile.name}</h1>
+            <p class="text-base sm:text-xl text-stone-200 font-medium">“${profile.slogan}”</p>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            ${profile.keywords.map(kw => `<span class="px-3 py-1 rounded-full text-xs font-medium bg-walnut-800 border border-amber-500/25 text-amber-200">${kw}</span>`).join('')}
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4 pt-2">
+            ${profile.strengths.map((s, i) => `
+              <div class="glass-card rounded-2xl p-4 space-y-1.5">
+                <span class="text-xs font-mono text-amber-400">CORE 0${i + 1}</span>
+                <h3 class="text-sm font-bold text-white">${s.title}</h3>
+                <p class="text-xs text-stone-300 leading-relaxed">${s.desc}</p>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+
+        <div class="space-y-4">
+          <h2 class="text-lg font-bold text-white wood-accent-line">경력 · 학업 · 수상 타임라인</h2>
+          <div class="space-y-2.5">
+            ${timeline.map(item => `
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1.5 py-2.5 border-b border-white/10">
+                <div class="flex items-start sm:items-center gap-3">
+                  <span class="font-mono text-sm font-bold text-amber-400 w-12 shrink-0">${item.year}</span>
+                  <div>
+                    <p class="text-sm font-semibold text-stone-100">${item.title}</p>
+                    <p class="text-xs text-stone-400">${item.org}</p>
+                  </div>
+                </div>
+                <span class="self-start sm:self-center text-[11px] font-mono px-2.5 py-0.5 rounded-full bg-white/10 text-amber-200">${item.badge}</span>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+
+        <div class="space-y-4">
+          <h2 class="text-lg font-bold text-white wood-accent-line">대표 프로젝트 (클릭 시 키노트 케이스 스터디)</h2>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            ${projects.map(p => `
+              <button onclick="openCaseStudy('${p.id}')" class="glass-card rounded-2xl p-5 text-left space-y-3 flex flex-col justify-between group active:scale-[0.99]">
+                <div class="space-y-2">
+                  <span class="text-[11px] font-mono text-amber-400">${p.tag}</span>
+                  <h3 class="text-base font-bold text-white group-hover:text-amber-300 transition-colors">${p.title}</h3>
+                  <p class="text-xs text-stone-300 leading-relaxed">${p.summary}</p>
+                </div>
+                <span class="text-xs font-semibold text-amber-400 pt-2 inline-flex items-center gap-1">케이스 스터디 슬라이드 보기 →</span>
+              </button>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    function toggleGreeting() {
+      appData.profile.showGreeting = !appData.profile.showGreeting;
+      saveAppData();
+      if (isTextMode) renderPortfolioInto('text-mode-body');
+      else renderPortfolioInto('portfolio-content-root');
+    }
+
+    function copyText(txt, msg) {
+      navigator.clipboard?.writeText(txt).then(() => showToast(msg)).catch(() => showToast(txt));
+    }
+
+    let activeCaseProject = null;
+    let activeCaseSlide = 0;
+
+    function openCaseStudy(projectId) {
+      activeCaseProject = appData.projects.find(p => p.id === projectId);
+      if (!activeCaseProject) return;
+      activeCaseSlide = 0;
+      document.getElementById('cs-tag').textContent = activeCaseProject.tag;
+      document.getElementById('cs-title').textContent = activeCaseProject.title;
+      document.getElementById('cs-subtitle').textContent = activeCaseProject.summary;
+      const modal = document.getElementById('case-study-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      renderCaseStudySlide();
+    }
+
+    function closeCaseStudy() {
+      const modal = document.getElementById('case-study-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function setCaseStudySlide(idx) { activeCaseSlide = idx; renderCaseStudySlide(); }
+    function nextCaseStudySlide() { activeCaseSlide = (activeCaseSlide + 1) % 3; renderCaseStudySlide(); }
+    function prevCaseStudySlide() { activeCaseSlide = (activeCaseSlide + 2) % 3; renderCaseStudySlide(); }
+
+    function renderCaseStudySlide() {
+      const slide = activeCaseProject.slides[activeCaseSlide];
+      document.getElementById('cs-counter').textContent = `${activeCaseSlide + 1} / 3`;
+      document.querySelectorAll('.cs-step-btn').forEach((btn, i) => {
+        btn.className = i === activeCaseSlide
+          ? 'cs-step-btn min-h-[38px] px-3 py-1.5 rounded-lg text-xs font-semibold bg-amber-500 text-walnut-950'
+          : 'cs-step-btn min-h-[38px] px-3 py-1.5 rounded-lg text-xs font-semibold bg-white/5 text-stone-300 hover:bg-white/10';
+      });
+      document.getElementById('cs-slide-body').innerHTML = `
+        <h4 class="text-base font-bold text-amber-300">${slide.heading}</h4>
+        <p class="text-sm text-stone-200 leading-relaxed">${slide.body}</p>
+        <ul class="space-y-1.5 pt-2">
+          ${slide.points.map(pt => `<li class="text-xs sm:text-sm text-stone-300 flex items-start gap-2"><span class="text-amber-400">•</span><span>${pt}</span></li>`).join('')}
+        </ul>
+      `;
+    }
+
+    // =========================================================================
+    // 5. MODE B: PERSONAL LIFE HUB DASHBOARD & MARKET ENGINE
+    // =========================================================================
+    let activeNewsCategory = '전체';
+
+    function calcDDay(dateStr) {
+      const today = new Date();
+      today.setHours(0, 0, 0, 0);
+      const target = new Date(dateStr);
+      target.setHours(0, 0, 0, 0);
+      const diff = Math.round((target - today) / (1000 * 60 * 60 * 24));
+      if (Number.isNaN(diff)) return '일정';
+      if (diff === 0) return 'D-Day';
+      return diff > 0 ? `D-${diff}` : `D+${Math.abs(diff)}`;
+    }
+
+    function statusBadgeClass(status) {
+      if (status === '마감임박') return 'bg-red-500/20 text-red-300 border-red-500/30';
+      if (status === '완료' || status === '지원완료') return 'bg-emerald-500/20 text-emerald-300 border-emerald-500/30';
+      return 'bg-amber-500/20 text-amber-300 border-amber-500/30';
+    }
+
+    // 무료 공개 API 연동 확장 포인트 (예: Finnhub / Alpha Vantage / 자체 Vercel Serverless Proxy)
+    async function fetchLiveMarketFeed() {
+      // 추후 실제 API 연동 시 아래 코드를 활성화하세요:
+      // const res = await fetch('https://your-proxy.vercel.app/api/market-quotes?symbols=NVDA,AAPL');
+      // const liveData = await res.json();
+      appData.indices.forEach(idx => {
+        const delta = (Math.random() - 0.48) * 0.45;
+        idx.price = Number((idx.price * (1 + delta / 100)).toFixed(2));
+        idx.changePct = Number((idx.changePct + delta).toFixed(2));
+      });
+      appData.watchlist.forEach(stk => {
+        const delta = (Math.random() - 0.48) * 0.7;
+        stk.price = Number((stk.price * (1 + delta / 100)).toFixed(stk.currency === '₩' ? 0 : 2));
+        stk.changePct = Number((stk.changePct + delta).toFixed(2));
+      });
+      saveAppData();
+      if (isTextMode) renderLifeHubInto('text-mode-body');
+      else renderLifeHubInto('hub-content-root');
+      showToast('증시 및 관심 종목 시세가 새로고침되었습니다.');
+    }
+
+    function renderLifeHubInto(containerId) {
+      const root = document.getElementById(containerId);
+      const { universityLinks, scholarships, careerLinks, jobs, indices, watchlist, news } = appData;
+      const filteredNews = activeNewsCategory === '전체' ? news : news.filter(n => n.category === activeNewsCategory);
+
+      root.innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-white/10 pb-4">
+          <div>
+            <span class="px-2.5 py-1 rounded-lg bg-sky-500/20 border border-sky-500/30 text-sky-300 text-xs font-mono">PERSONAL LIFE HUB MODE</span>
+            <h1 class="text-lg sm:text-2xl font-bold text-white mt-2">올인원 개인 허브 — 대학 · 장학 · 취업 · 증시 · 뉴스</h1>
+          </div>
+          <div class="flex items-center gap-2 w-full sm:w-auto">
+            <button onclick="fetchLiveMarketFeed()" class="flex-1 sm:flex-initial min-h-[40px] px-3 py-2 rounded-xl text-xs font-medium bg-white/10 hover:bg-white/20 text-stone-200">🔄 시세 새로고침</button>
+            <button onclick="openEditModal()" class="flex-1 sm:flex-initial min-h-[40px] px-4 py-2 rounded-xl text-xs font-bold bg-amber-500 hover:bg-amber-400 text-walnut-950 shadow">⚙️ 데이터 관리/편집</button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+          <div class="lg:col-span-5 glass-card rounded-2xl p-4 sm:p-5 space-y-4">
+            <h2 class="text-sm font-bold text-amber-300 uppercase tracking-wider">🎓 대학교 스마트 포털 런처</h2>
+            <div class="grid grid-cols-2 gap-2.5">
+              ${universityLinks.map(u => `
+                <a href="${u.url}" target="_blank" rel="noopener noreferrer" class="min-h-[48px] p-3 rounded-xl bg-walnut-900/80 hover:bg-walnut-800 border border-white/10 hover:border-amber-500/40 flex items-center gap-2.5 transition-all">
+                  <span class="text-lg">${u.icon}</span>
+                  <span class="text-xs font-medium text-stone-100 truncate">${u.name}</span>
+                </a>
+              `).join('')}
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 glass-card rounded-2xl p-4 sm:p-5 space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <h2 class="text-sm font-bold text-amber-300 uppercase tracking-wider">📅 장학금 · 등록금 · 학사 D-Day</h2>
+              <button onclick="quickAddScholarship()" class="min-h-[34px] text-xs px-3 py-1 rounded-lg bg-amber-500/20 text-amber-300 hover:bg-amber-500/30">+ 일정 추가</button>
+            </div>
+            <div class="space-y-2.5 max-h-60 overflow-y-auto pr-1">
+              ${scholarships.map(s => `
+                <div class="flex items-center justify-between gap-2 p-3 rounded-xl bg-walnut-900/75 border border-white/10">
+                  <div class="flex items-center gap-2.5 min-w-0">
+                    <span class="font-mono text-xs font-bold px-2 py-1 rounded bg-amber-500/15 text-amber-300 shrink-0">${calcDDay(s.deadline)}</span>
+                    <div class="min-w-0">
+                      <p class="text-xs sm:text-sm font-medium text-stone-100 truncate">${s.title}</p>
+                      <p class="text-[11px] text-stone-400">마감: ${s.deadline} · ${s.category}</p>
+                    </div>
+                  </div>
+                  <div class="flex items-center gap-1.5 shrink-0">
+                    <button onclick="cycleScholarshipStatus('${s.id}')" class="min-h-[30px] text-[11px] px-2.5 py-0.5 rounded-full border ${statusBadgeClass(s.status)}" title="클릭하여 상태 변경">${s.status}</button>
+                    <button onclick="deleteScholarship('${s.id}')" class="w-7 h-7 flex items-center justify-center text-stone-500 hover:text-red-400 text-xs">✕</button>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card rounded-2xl p-4 sm:p-5 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h2 class="text-sm font-bold text-amber-300 uppercase tracking-wider">📈 글로벌 주요 지수 & 관심 종목</h2>
+            <button onclick="quickAddStock()" class="min-h-[34px] text-xs px-3 py-1 rounded-lg bg-amber-500/20 text-amber-300 hover:bg-amber-500/30">+ 종목 추가</button>
+          </div>
+          <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-2.5">
+            ${indices.map(idx => `
+              <div class="p-3 rounded-xl bg-walnut-900/80 border border-white/10">
+                <p class="text-[11px] font-mono text-stone-400">${idx.symbol}</p>
+                <p class="text-sm font-bold text-white mt-0.5">${idx.price.toLocaleString()}</p>
+                <p class="text-xs font-mono mt-0.5 ${idx.changePct >= 0 ? 'text-emerald-400' : 'text-red-400'}">
+                  ${idx.changePct >= 0 ? '▲' : '▼'} ${Math.abs(idx.changePct)}%
+                </p>
+              </div>
+            `).join('')}
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 pt-1">
+            ${watchlist.map(stk => {
+              const gap = (((stk.target - stk.price) / stk.price) * 100).toFixed(1);
+              return `
+                <div class="p-3.5 rounded-xl bg-walnut-900/60 border border-white/10 flex flex-col justify-between space-y-2">
+                  <div class="flex items-start justify-between">
+                    <div>
+                      <p class="text-xs font-bold text-white">${stk.name}</p>
+                      <p class="text-[11px] font-mono text-stone-400">${stk.ticker}</p>
+                    </div>
+                    <button onclick="deleteStock('${stk.id}')" class="w-6 h-6 text-stone-500 hover:text-red-400 text-xs">✕</button>
+                  </div>
+                  <div class="flex items-baseline justify-between">
+                    <span class="text-base font-bold font-mono text-stone-100">${stk.currency}${stk.price.toLocaleString()}</span>
+                    <span class="text-xs font-mono ${stk.changePct >= 0 ? 'text-emerald-400' : 'text-red-400'}">${stk.changePct >= 0 ? '+' : ''}${stk.changePct}%</span>
+                  </div>
+                  <p class="text-[11px] text-stone-400">목표가 ${stk.currency}${stk.target.toLocaleString()} (괴리율 ${gap}%)</p>
+                </div>
+              `;
+            }).join('')}
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+          <div class="lg:col-span-5 glass-card rounded-2xl p-4 sm:p-5 space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <h2 class="text-sm font-bold text-amber-300 uppercase tracking-wider">💼 채용 플랫폼 & 지원 현황</h2>
+              <button onclick="quickAddJob()" class="min-h-[34px] text-xs px-3 py-1 rounded-lg bg-amber-500/20 text-amber-300 hover:bg-amber-500/30">+ 공고 추가</button>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              ${careerLinks.map(c => `<a href="${c.url}" target="_blank" rel="noopener noreferrer" class="min-h-[34px] inline-flex items-center px-2.5 py-1 rounded-lg bg-white/5 hover:bg-white/15 text-xs text-stone-200 border border-white/10">${c.name} ↗</a>`).join('')}
+            </div>
+            <div class="space-y-2">
+              ${jobs.map(j => `
+                <div class="p-3 rounded-xl bg-walnut-900/75 border border-white/10 flex items-center justify-between gap-2">
+                  <div class="min-w-0">
+                    <p class="text-xs font-bold text-white truncate">${j.company}</p>
+                    <p class="text-[11px] text-stone-400 truncate">${j.role} · ${j.deadline}</p>
+                  </div>
+                  <div class="flex items-center gap-1.5 shrink-0">
+                    <button onclick="cycleJobStatus('${j.id}')" class="min-h-[30px] text-[11px] px-2.5 py-0.5 rounded-full border ${statusBadgeClass(j.status)}">${j.status}</button>
+                    <button onclick="deleteJob('${j.id}')" class="w-7 h-7 flex items-center justify-center text-stone-500 hover:text-red-400 text-xs">✕</button>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 glass-card rounded-2xl p-4 sm:p-5 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <h2 class="text-sm font-bold text-amber-300 uppercase tracking-wider">📰 주요 뉴스 & 브리핑 리더</h2>
+              <div class="flex flex-wrap gap-1.5">
+                ${['전체', 'IT/테크', '경제/증시', '대학/교육'].map(cat => `
+                  <button onclick="setNewsCategory('${cat}')" class="min-h-[32px] px-2.5 py-1 rounded-lg text-[11px] font-medium ${activeNewsCategory === cat ? 'bg-amber-500 text-walnut-950 font-bold' : 'bg-white/5 text-stone-300 hover:bg-white/10'}">${cat}</button>
+                `).join('')}
+              </div>
+            </div>
+            <div class="space-y-2.5">
+              ${filteredNews.map(n => `
+                <div class="p-3 rounded-xl bg-walnut-900/75 border border-white/10 space-y-2">
+                  <div class="flex items-start justify-between gap-2">
+                    <div>
+                      <span class="text-[10px] font-mono text-amber-400">${n.category} · ${n.source} · ${n.time}</span>
+                      <p class="text-xs sm:text-sm font-medium text-stone-100 mt-0.5">${n.title}</p>
+                    </div>
+                    <button onclick="toggleBookmark('${n.id}')" class="w-8 h-8 flex items-center justify-center text-base shrink-0" title="북마크">${n.bookmarked ? '⭐' : '☆'}</button>
+                  </div>
+                  <input type="text" value="${n.memo || ''}" onchange="updateNewsMemo('${n.id}', this.value)" placeholder="나만의 짧은 메모 입력 후 Enter..." class="w-full min-h-[34px] bg-black/25 border border-white/10 rounded-lg px-2.5 py-1 text-xs text-stone-200 focus:outline-none focus:border-amber-400" />
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function refreshHubView() {
+      saveAppData();
+      if (isTextMode) renderLifeHubInto('text-mode-body');
+      else renderLifeHubInto('hub-content-root');
+    }
+
+    function cycleScholarshipStatus(id) {
+      const order = ['신청가능', '마감임박', '완료'];
+      const item = appData.scholarships.find(s => s.id === id);
+      if (item) item.status = order[(order.indexOf(item.status) + 1) % order.length];
+      refreshHubView();
+    }
+    function deleteScholarship(id) {
+      appData.scholarships = appData.scholarships.filter(s => s.id !== id);
+      refreshHubView();
+    }
+    function quickAddScholarship() {
+      const title = prompt('장학금 또는 학사 일정 제목을 입력하세요:');
+      if (!title) return;
+      const deadline = prompt('마감일 (YYYY-MM-DD):', '2027-01-25') || '2027-01-25';
+      appData.scholarships.unshift({ id: 'sch-' + Date.now(), title, deadline, status: '신청가능', category: '학사' });
+      refreshHubView();
+      showToast('새 일정이 추가되었습니다.');
+    }
+
+    function quickAddStock() {
+      const ticker = prompt('종목 티커를 입력하세요 (예: TSLA, 000660.KS):');
+      if (!ticker) return;
+      const name = prompt('기업명:', ticker) || ticker;
+      const price = Number(prompt('현재가:', '100')) || 100;
+      const target = Number(prompt('목표가:', String(Math.round(price * 1.2)))) || price * 1.2;
+      const currency = ticker.endsWith('.KS') ? '₩' : '$';
+      appData.watchlist.push({ id: 'stk-' + Date.now(), ticker, name, price, target, changePct: 0.0, currency });
+      refreshHubView();
+      showToast(`${name} 종목이 추가되었습니다.`);
+    }
+    function deleteStock(id) {
+      appData.watchlist = appData.watchlist.filter(s => s.id !== id);
+      refreshHubView();
+    }
+
+    function cycleJobStatus(id) {
+      const order = ['관심공고', '서류준비', '지원완료'];
+      const item = appData.jobs.find(j => j.id === id);
+      if (item) item.status = order[(order.indexOf(item.status) + 1) % order.length];
+      refreshHubView();
+    }
+    function deleteJob(id) {
+      appData.jobs = appData.jobs.filter(j => j.id !== id);
+      refreshHubView();
+    }
+    function quickAddJob() {
+      const company = prompt('기업명을 입력하세요:');
+      if (!company) return;
+      const role = prompt('지원 직무:', 'Frontend Engineer') || 'Frontend Engineer';
+      const deadline = prompt('마감일 (YYYY-MM-DD):', '2027-02-01') || '2027-02-01';
+      appData.jobs.unshift({ id: 'job-' + Date.now(), company, role, deadline, status: '관심공고' });
+      refreshHubView();
+    }
+
+    function setNewsCategory(cat) { activeNewsCategory = cat; refreshHubView(); }
+    function toggleBookmark(id) {
+      const item = appData.news.find(n => n.id === id);
+      if (item) item.bookmarked = !item.bookmarked;
+      refreshHubView();
+    }
+    function updateNewsMemo(id, val) {
+      const item = appData.news.find(n => n.id === id);
+      if (item) item.memo = val;
+      saveAppData();
+      showToast('메모가 저장되었습니다.');
+    }
+
+    // =========================================================================
+    // 6. CUSTOM EDIT MODAL & JSON BACKUP / RESTORE
+    // =========================================================================
+    function openEditModal() {
+      const body = document.getElementById('edit-modal-body');
+      body.innerHTML = `
+        <div class="space-y-3">
+          <h4 class="text-sm font-bold text-amber-300">1. 포트폴리오 기본 프로필</h4>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="text-[11px] text-stone-400">이름</label>
+              <input id="ed-name" value="${appData.profile.name}" class="w-full min-h-[40px] mt-1 px-3 py-2 rounded-xl bg-walnut-900 border border-white/15 text-xs text-white" />
+            </div>
+            <div>
+              <label class="text-[11px] text-stone-400">직무/전공 타이틀</label>
+              <input id="ed-role" value="${appData.profile.role}" class="w-full min-h-[40px] mt-1 px-3 py-2 rounded-xl bg-walnut-900 border border-white/15 text-xs text-white" />
+            </div>
+          </div>
+          <div>
+            <label class="text-[11px] text-stone-400">한 줄 슬로건</label>
+            <input id="ed-slogan" value="${appData.profile.slogan}" class="w-full min-h-[40px] mt-1 px-3 py-2 rounded-xl bg-walnut-900 border border-white/15 text-xs text-white" />
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="text-[11px] text-stone-400">이메일</label>
+              <input id="ed-email" value="${appData.profile.email}" class="w-full min-h-[40px] mt-1 px-3 py-2 rounded-xl bg-walnut-900 border border-white/15 text-xs text-white" />
+            </div>
+            <div>
+              <label class="text-[11px] text-stone-400">GitHub URL</label>
+              <input id="ed-github" value="${appData.profile.github}" class="w-full min-h-[40px] mt-1 px-3 py-2 rounded-xl bg-walnut-900 border border-white/15 text-xs text-white" />
+            </div>
+          </div>
+        </div>
+
+        <div class="space-y-3 pt-2 border-t border-white/10">
+          <h4 class="text-sm font-bold text-amber-300">2. 대학교 포털 바로가기 URL 편집</h4>
+          <div class="space-y-2">
+            ${appData.universityLinks.map((u, i) => `
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                <input id="ed-univ-name-${i}" value="${u.name}" class="min-h-[38px] px-3 py-1.5 rounded-xl bg-walnut-900 border border-white/15 text-xs text-white" />
+                <input id="ed-univ-url-${i}" value="${u.url}" class="min-h-[38px] px-3 py-1.5 rounded-xl bg-walnut-900 border border-white/15 text-xs font-mono text-amber-200" />
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+      const modal = document.getElementById('edit-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeEditModal() {
+      const modal = document.getElementById('edit-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function saveEditModal() {
+      appData.profile.name = document.getElementById('ed-name').value.trim() || appData.profile.name;
+      appData.profile.role = document.getElementById('ed-role').value.trim() || appData.profile.role;
+      appData.profile.slogan = document.getElementById('ed-slogan').value.trim() || appData.profile.slogan;
+      appData.profile.email = document.getElementById('ed-email').value.trim() || appData.profile.email;
+      appData.profile.github = document.getElementById('ed-github').value.trim() || appData.profile.github;
+
+      appData.universityLinks.forEach((u, i) => {
+        u.name = document.getElementById(`ed-univ-name-${i}`).value.trim() || u.name;
+        u.url = document.getElementById(`ed-univ-url-${i}`).value.trim() || u.url;
+      });
+
+      saveAppData();
+      closeEditModal();
+      if (isTextMode) switchTextTab('lifehub');
+      else renderLifeHubInto('hub-content-root');
+      showToast('모든 변경사항이 localStorage에 저장되었습니다.');
+    }
+
+    function exportDataJSON() {
+      const blob = new Blob([JSON.stringify(appData, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `taeyeon-studio-backup-${new Date().toISOString().slice(0, 10)}.json`;
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('JSON 백업 파일이 다운로드되었습니다.');
+    }
+
+    function importDataJSON(e) {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        try {
+          const parsed = JSON.parse(ev.target.result);
+          appData = { ...structuredClone(DEFAULT_DATA), ...parsed };
+          saveAppData();
+          closeEditModal();
+          refreshHubView();
+          showToast('JSON 백업 데이터가 성공적으로 복원되었습니다.');
+        } catch {
+          showToast('올바른 JSON 파일이 아닙니다.');
+        }
+      };
+      reader.readAsText(file);
+    }
+
+    function resetToDefaultData() {
+      if (!confirm('모든 데이터를 초기 샘플 상태로 되돌리시겠습니까?')) return;
+      appData = structuredClone(DEFAULT_DATA);
+      saveAppData();
+      closeEditModal();
+      refreshHubView();
+      showToast('초기 데이터로 복원되었습니다.');
+    }
+
+    // =========================================================================
+    // 7. BOOTSTRAP
+    // =========================================================================
+    document.addEventListener('DOMContentLoaded', () => {
+      initThreeScene();
+      goToSlide(0);
+
+      document.querySelectorAll('.mode-btn').forEach(btn => {
+        btn.addEventListener('click', () => setAppMode(btn.dataset.mode));
+      });
+      document.getElementById('toggle-text-mode').addEventListener('click', toggleTextMode);
+      document.querySelectorAll('.slide-dot').forEach(dot => {
+        dot.addEventListener('click', () => goToSlide(Number(dot.dataset.slide)));
+      });
+    });
+  </script>
+</body>
+</html>
